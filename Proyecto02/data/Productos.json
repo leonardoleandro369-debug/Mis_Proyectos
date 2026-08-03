@@ -1,0 +1,845 @@
+[
+    {
+        "id":1,
+        "nombre":"Ryzen 7 5700x",
+        "categoria":"Procesadores",
+        "precio": 750.00,
+        "stock": 20,
+        "imagen": "https://computershopperu.com/715-medium_default/procesador-amd-ryzen-7-5700x-340ghz-hasta-460ghz-32mb-8-core-am4-pn100-100000926wof.jpg",
+        "Especificaciones": [
+            "nucleos 8",
+            "hilos 16",
+            "frecuencia_base 3.4GHz",
+            "frecuencia_maxima 4.6GHz",
+            "cache 32MB",
+            "socket AM4"
+        ],
+        "descripcion": "procesador ryzen 7 5700x con 12 nucleos"
+    },
+    {
+        "id": 2,
+        "nombre": "RTX 5060",
+        "categoria": "Tarjeta Grafica",
+        "precio": 1050.00,
+        "stock": 15,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_902189-MLA98091626323_112025-F.webp",
+        "Especificaciones": [
+            "memoria 8GB GDDR6",
+            "frecuencia_base 1.5GHz",
+            "frecuencia_maxima 1.8GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion": "tarjeta de video NVIDIA RTX 5060."
+    },
+    {
+        "id":3,
+        "nombre":"Ryzen 9 9950x3d",
+        "categoria":"Procesadores",
+        "precio": 1200.00,
+        "stock": 10,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_898274-MLA99939354849_112025-F.webp",
+        "Especificaciones": [
+            "nucleos 16",
+            "hilos 32",
+            "frecuencia_base 3.5GHz",
+            "frecuencia_maxima 4.9GHz",
+            "cache 64MB",
+            "socket AM4"
+        ],
+        "descripcion":"procesador ryzen 9 9950x3d con 16 nucleos."
+    },
+    {
+        "id":4,
+        "nombre": "Ryzen 9 9700x",
+        "categoria": "Procesadores",
+        "precio": 950.00,
+        "stock": 5,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_790734-MLA99954615611_112025-F.webp",
+        "Especificaciones": [
+            "nucleos 12",
+            "hilos 24",
+            "frecuencia_base 3.8GHz",
+            "frecuencia_maxima 4.7GHz",
+            "cache 64MB",
+            "socket AM4"
+        ],
+        "descripcion": "procesador ryzen 9 9700x con 12 nucleos."
+    },
+    {
+        "id":5,
+        "nombre": "Core Ultra 9 285K",
+        "categoria": "Procesadores",
+        "precio": 1100.00,
+        "stock": 8,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_619665-MLA99502161318_112025-F.webp",
+        "Especificaciones": [
+            "nucleos 12",
+            "hilos 24",
+            "frecuencia_base 3.9GHz",
+            "frecuencia_maxima 5.0GHz",
+            "cache 30MB",
+            "socket LGA1851"
+        ],
+        "descripcion": "procesador core ultra 9 285k con 12 nucleos."
+    },
+
+    {
+        "id":6,
+        "nombre": "Core Ultra 7 265K",
+        "categoria": "Procesadores",
+        "precio": 850.00,
+        "stock": 12,
+        "imagen": "https://computershopperu.com/2504-medium_default/procesador-intel-core-ultra-7-265k-390ghz-hasta-550ghz-30mb-20-core-lga1851-pnbx80768265k.jpg",
+        "Especificaciones": [
+            "nucleos 12",
+            "hilos 24",
+            "frecuencia_base 3.9GHz",
+            "frecuencia_maxima 5.0GHz",
+            "cache 30MB",
+            "socket LGA1851"
+        ],
+        "descripcion": "procesador core ultra 7 265k con 12 nucleos."
+    },
+
+    {
+        "id":7,
+        "nombre":"Core i5-14600K",
+        "categoria":"Procesadores",
+        "precio": 650.00,
+        "stock": 18,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_967783-MPE90661983713_082025-F.webp",
+        "Especificaciones": [
+            "nucleos 12",
+            "hilos 24",
+            "frecuencia_base 3.9GHz",
+            "frecuencia_maxima 5.0GHz",
+            "cache 30MB",
+            "socket LGA1851"
+        ],
+        "descripcion":"procesador core i5-14600k con 12 nucleos."
+    },
+
+    {
+        "id":8,
+        "nombre":"GeForce RTX 5090",
+        "categoria":"Tarjeta Grafica",
+        "precio": 1200.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_701342-MPE84013425732_052025-F.webp",
+        "Especificaciones": [
+            "memoria 24GB GDDR6X",
+            "frecuencia_base 1.7GHz",
+            "frecuencia_maxima 2.0GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion":"tarjeta de video NVIDIA RTX 5090."
+    },
+
+    {
+        "id":9,
+        "nombre": "GeForce RTX 5070 Ti",
+        "categoria": "Tarjeta Grafica",
+        "precio": 950.00,
+        "stock": 15,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_975573-MLA99938007021_112025-F.webp",
+        "Especificaciones": [
+            "memoria 16GB GDDR6",
+            "frecuencia_base 1.6GHz",
+            "frecuencia_maxima 1.9GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion": "tarjeta de video NVIDIA RTX 5070 Ti."
+    },
+
+    {
+        "id":10,
+        "nombre": "Radeon RX 9070 XT",
+        "categoria": "Tarjeta Grafica",
+        "precio": 1050.00,
+        "stock": 12,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_991496-MPE85667551734_062025-F.webp",
+        "Especificaciones": [
+            "memoria 16GB GDDR6",
+            "frecuencia_base 1.6GHz",
+            "frecuencia_maxima 1.9GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion": "tarjeta de video AMD Radeon RX 9070 XT."
+    },
+
+    {
+        "id":11,
+        "nombre":"Radeon RX 7800 XT",
+        "categoria":"Tarjeta Grafica",
+        "precio": 850.00,
+        "stock": 20,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_920800-MPE85063089990_052025-F.webp",
+        "Especificaciones": [
+            "memoria 12GB GDDR6",
+            "frecuencia_base 1.5GHz",
+            "frecuencia_maxima 1.8GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion":"tarjeta de video AMD Radeon RX 7800 XT."   
+    },
+    {
+        "id":12,
+        "nombre":"Arc B580",
+        "categoria":"Tarjeta Grafica",
+        "precio": 750.00,
+        "stock": 25,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_863885-MPE95286814960_102025-F.webp",
+        "Especificaciones": [
+            "memoria 8GB GDDR6",
+            "frecuencia_base 1.4GHz",
+            "frecuencia_maxima 1.7GHz",
+            "puertos HDMI, DisplayPort",
+            "ray_tracing true",
+            "DLSS true"
+        ],
+        "descripcion":"tarjeta de video Intel Arc B580."
+    },
+
+    {
+        "id":13,
+        "nombre":"Corsair Vengeance LPX",
+        "categoria":"Memoria RAM",
+        "precio": 150.00,
+        "stock": 30,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3200MHz",
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_823866-MLA92131130392_092025-F.webp",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3200MHz",
+            "tipo DDR4",
+            "latencia CL16",
+            "voltaje 1.35V"
+        ],
+        "descripcion":"memoria ram corsair vengeance lpx 16gb (2 x 8gb) 3200mhz."
+    },
+
+    {
+        "id":14,
+        "nombre":"Kingston FURY Beast",
+        "categoria":"Memoria RAM",
+        "precio": 200.00,
+        "stock": 25,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3200MHz",
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_624678-MLA99932790867_112025-F.webp",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3200MHz",
+            "tipo DDR4",
+            "latencia CL16",
+            "voltaje 1.35V"
+        ],
+        "descripcion":"memoria ram kingston fury beast 16gb (2 x 8gb) 3200mhz."
+    },
+
+    {
+        "id":15,
+        "nombre":"Corsair Vengeance RGB",
+        "categoria":"Memoria RAM",
+        "precio": 250.00,
+        "stock": 20,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3600MHz",
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_630490-MLA42809229428_072020-F.webp",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3600MHz",
+            "tipo DDR4",
+            "latencia CL18",
+            "voltaje 1.35V"
+        ],
+        "descripcion":"memoria ram corsair vengeance rgb 16gb (2 x 8gb) 3600mhz."
+    },
+
+    {
+        "id":16,
+        "nombre":"G.Skill Trident Z RGB",
+        "categoria":"Memoria RAM",
+        "precio": 300.00,
+        "stock": 15,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3600MHz",
+        "imagen":"https://m.media-amazon.com/images/I/71DiVTefKBL._AC_SX679_.jpg",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3600MHz",
+            "tipo DDR4",
+            "latencia CL16",
+            "voltaje 1.45V"
+        ],
+        "descripcion":"memoria ram g.skill trident z rgb 16gb (2 x 8gb) 3600mhz."
+    },
+
+    {
+        "id":17,
+        "nombre":"Crucial Ballistix",
+        "categoria":"Memoria RAM",
+        "precio": 180.00,
+        "stock": 20,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3200MHz",
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_772549-MLU72529100061_102023-F.webp",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3200MHz",
+            "tipo DDR4",
+            "latencia CL16",
+            "voltaje 1.35V"
+        ],
+        "descripcion":"memoria ram crucial ballistix 16gb (2 x 8gb) 3200mhz."
+    },
+
+    {
+        "id":18,
+        "nombre":"Kingston FURY Beast RGB",
+        "categoria":"Memoria RAM",
+        "precio": 220.00,
+        "stock": 15,
+        "capacidad": "16GB (2 x 8GB)",
+        "frecuencia": "3600MHz",
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_624678-MLA99932790867_112025-F.webp",
+        "Especificaciones": [
+            "capacidad 16GB (2 x 8GB)",
+            "frecuencia 3600MHz",
+            "tipo DDR4",
+            "latencia CL18",
+            "voltaje 1.35V"
+        ],
+        "descripcion":"memoria ram kingston fury beast rgb 16gb (2 x 8gb) 3600mhz."
+    },
+
+    {
+        "id":19,
+        "nombre":"LG UltraGear 27GS85Q-B",
+        "categoria":"Monitor",
+        "precio": 400.00,
+        "stock": 10,
+        "imagen":"https://www.lg.com/content/dam/channel/wcms/fr/images/moniteurs/27gs85q-b/gallery/ultragear-27gs85q-gallery-01-2010.jpg/jcr:content/renditions/thum-1600x1062.jpeg?w=800",
+        "Especificaciones": [
+            "tamaño 27 pulgadas",
+            "resolución 2560x1440",
+            "frecuencia de actualización 165Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor lg ultragear 27gs85q-b 27 pulgadas 2560x1440 165hz ips 1ms."
+    },
+
+    {
+        "id":20,
+        "nombre":"ASUS TUF Gaming VG249Q1A",
+        "categoria":"Monitor",
+        "precio": 300.00,
+        "stock": 15,
+        "imagen":"https://dlcdnwebimgs.asus.com/gain/86c3afc9-0e50-48a0-9512-fc48682c3d0f/w692",
+        "Especificaciones": [
+            "tamaño 24 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor asus tuf gaming vg249q1a 24 pulgadas 1920x1080 144hz ips 1ms."
+    },
+
+    {
+        "id":21,
+        "nombre":"Samsung Odyssey G5",
+        "categoria":"Monitor",
+        "precio": 350.00,
+        "stock": 12,
+        "imagen":"https://images.samsung.com/is/image/samsung/p6pim/ca/ls27cg550enxza/gallery/ca-odyssey-g5-32g55c-488653-ls27cg550enxza-539278078?$1164_776_PNG$",
+        "Especificaciones": [
+            "tamaño 27 pulgadas",
+            "resolución 2560x1440",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel VA",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor samsung odyssey g5 27 pulgadas 2560x1440 144hz va 1ms."
+    },
+
+    {
+        "id":22,
+        "nombre":"AOC 24G2SP",
+        "categoria":"Monitor",
+        "precio": 250.00,
+        "stock": 20,
+        "imagen":"https://cdn.sanity.io/images/hf5b3axp/production/f1ac8fd7e3751476c11d06b893ad42cc27b183bb-3840x3840.png?w=1920&fit=max&auto=format",
+        "Especificaciones": [
+            "tamaño 24 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 165Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor aoc 24g2sp 24 pulgadas 1920x1080 165hz ips 1ms."
+    },
+
+    {
+        "id":23,
+        "nombre":"MSI G244F",
+        "categoria":"Monitor",
+        "precio": 280.00,
+        "stock": 18,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_819179-MLA99935492563_112025-F.webp",
+        "Especificaciones": [
+            "tamaño 24 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor msi g244f 24 pulgadas 1920x1080 144hz ips 1ms."
+    },
+    {
+        "id":24,
+        "nombre":"LG UltraGear 27GN800",
+        "categoria":"Monitor",
+        "precio": 450.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_765293-MLC73981459024_012024-F.webp",
+        "Especificaciones": [
+            "tamaño 27 pulgadas",
+            "resolución 2560x1440",
+            "frecuencia de actualización 165Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms"
+        ],
+        "descripcion":"monitor lg ultragear 27gn800 27 pulgadas 2560x1440 165hz ips 1ms."
+    },
+
+    {
+        "id":25,
+        "nombre":"Acer Nitro V 15",
+        "categoria":"Laptops",
+        "precio": 500.00,
+        "stock": 8,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_945537-MPE109828315854_042026-F.webp",
+        "Especificaciones": [
+            "tamaño 15 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms",
+            "AMD Ryzen 5/7/9",
+            "NVIDIA GeForce RTX 4060/4070/4080",
+            "Memoria RAM 16GB/32GB",
+            "Almacenamiento SSD 512GB/1TB"
+        ],
+        "descripcion":"laptop acer nitro v 15 15 pulgadas 1920x1080 144hz ips 1ms."
+    },
+
+    {
+        "id":26,
+        "nombre":"Lenovo LOQ 15",
+        "categoria":"Laptops",
+        "precio": 550.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_807227-MPE97228141400_112025-F.webp",
+        "Especificaciones": [
+            "tamaño 15 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms",
+            "AMD Ryzen 5/7/9",
+            "NVIDIA GeForce RTX 4060/4070/4080",
+            "Memoria RAM 16GB/32GB",
+            "Almacenamiento SSD 512GB/1TB"
+        ],
+        "descripcion":"laptop lenovo loq 15 15 pulgadas 1920x1080 144hz ips 1ms."
+    },
+
+    {
+        "id":27,
+        "nombre":"ASUS TUF A15",
+        "categoria":"Laptops",
+        "precio": 600.00,
+        "stock": 12,
+        "imagen":"https://dlcdnwebimgs.asus.com/gain/6c49e355-de25-403c-b8c2-eb0ad4cc8a78/w300/fwebp",
+        "Especificaciones": [
+            "tamaño 15 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms",
+            "AMD Ryzen 5/7/9",
+            "NVIDIA GeForce RTX 4060/4070/4080",
+            "Memoria RAM 16GB/32GB",
+            "Almacenamiento SSD 512GB/1TB"
+        ],
+        "descripcion":"laptop asus tuf a15 15 pulgadas 1920x1080 144hz ips 1ms."
+    },
+
+    {
+        "id":28,
+        "nombre":"ASUS ROG Strix G16",
+        "categoria":"Laptops",
+        "precio": 700.00,
+        "stock": 15,
+        "imagen":"https://pe.store.asus.com/media/catalog/product/r/o/rog-strix-g16_g615lp-rv019w_1.png?width=439&height=439&store=rog_es_PE&image-type=image/png",
+        "Especificaciones": [
+            "tamaño 16 pulgadas",
+            "resolución 2560x1600",
+            "frecuencia de actualización 165Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms",
+            "Intel Core i7/i9",
+            "NVIDIA GeForce RTX 4060/4070/4080",
+            "Memoria RAM 16GB/32GB",
+            "Almacenamiento SSD 512GB/1TB"
+        ],
+        "descripcion":"laptop asus rog strix g16 16 pulgadas 2560x1600 165hz ips 1ms."
+    },
+
+    {
+        "id":29,
+        "nombre":"Lenovo Legion Pro 5",
+        "categoria":"Laptops",
+        "precio": 750.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_968749-MLA103995853450_012026-F.webp",
+        "Especificaciones": [
+            "tamaño 15 pulgadas",
+            "resolución 1920x1080",
+            "frecuencia de actualización 144Hz",
+            "tipo de panel IPS",
+            "tiempo de respuesta 1ms",
+            "AMD Ryzen 5/7/9",
+            "NVIDIA GeForce RTX 4060/4070/4080",
+            "Memoria RAM 16GB/32GB",
+            "Almacenamiento SSD 512GB/1TB"
+        ],
+        "descripcion":"laptop lenovo legion pro 5 15 pulgadas 1920x1080 144hz ips 1ms."
+    },
+
+    {
+        "id":30,
+        "nombre":"Logitech G Pro X Superlight 2",
+        "categoria":"Mouse",
+        "precio": 150.00,
+        "stock": 20,
+        "imagen":"https://dojiw2m9tvv09.cloudfront.net/48881/product/X_gallery-5-pro-x-superlight-2-gaming-mouse-magenta5134.png?144&t=1785729487",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 25,600 DPI",
+            "peso 63 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],  
+        "descripcion": "mouse logitech g pro x superlight 2 con sensor óptico y resolución de 25,600 DPI."
+    },
+
+    {
+        "id":31,
+        "nombre":"Razer Viper V3 Pro",
+        "categoria":"Mouse",
+        "precio": 130.00,
+        "stock": 15,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_949119-MPE112856009560_072026-F.webp",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 20,000 DPI",
+            "peso 59 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],
+        "descripcion": "mouse razer viper v3 pro con sensor óptico y resolución de 20,000 DPI."
+    },
+
+    {
+        "id":32,
+        "nombre":"DeathAdder V3 Pro",
+        "categoria":"Mouse",
+        "precio": 120.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_787800-MLA108926929270_032026-F.webp",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 20,000 DPI",
+            "peso 74 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],
+        "descripcion": "mouse deathadder v3 pro con sensor óptico y resolución de 20,000 DPI."
+    },
+
+    {
+        "id":33,
+        "nombre":"SteelSeries Aerox 5 Wireless",
+        "categoria":"Mouse",
+        "precio": 140.00,
+        "stock": 12,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_907577-MLA96254222866_102025-F.webp",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 18,000 DPI",
+            "peso 66 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],
+        "descripcion": "mouse steelseries aerox 5 wireless con sensor óptico y resolución de 18,000 DPI."
+    },
+
+    {
+        "id":34,
+        "nombre":"Corsair Darkstar",
+        "categoria":"Mouse",
+        "precio": 160.00,
+        "stock": 8,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_924603-MPE112783034348_062026-F.webp",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 20,000 DPI",
+            "peso 69 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],
+        "descripcion": "mouse corsair darkstar con sensor óptico y resolución de 20,000 DPI."
+    },
+
+    {
+        "id":35,
+        "nombre":"Glorious Model O 2",
+        "categoria":"Mouse",
+        "precio": 110.00,
+        "stock": 15,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_855286-MLA95137929296_102025-F.webp",
+        "Especificaciones": [
+            "tipo de sensor óptico",
+            "resolución 12,000 DPI",
+            "peso 67 gramos",
+            "conectividad inalámbrica",
+            "batería recargable"
+        ],
+        "descripcion": "mouse glorious model o 2 con sensor óptico y resolución de 12,000 DPI."
+    },
+
+    {
+        "id":36,
+        "nombre":"SteelSeries Apex Pro TKL Gen 3",
+        "categoria":"Teclados",
+        "precio": 200.00,
+        "stock": 10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_849921-MLA80921324379_112024-F.webp",
+        "Especificaciones": [
+            "tipo de interruptor mecánico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad USB",
+            "teclado compacto TKL"
+        ],  
+        "descripcion": "teclado steelseries apex pro tkl gen 3 con interruptores mecánicos y retroiluminación RGB."
+    },
+
+    {
+        "id":37,
+        "nombre":"Razer Huntsman V3 Pro TKL",
+        "categoria":"Teclados",
+        "precio": 320.00,
+        "stock": 8,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_883789-MPE92312682656_092025-F.webp",
+        "Especificaciones": [
+            "tipo de interruptor óptico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad USB",
+            "teclado compacto TKL"
+        ],
+        "descripcion": "teclado razer huntsman v3 pro tkl con interruptores ópticos y retroiluminación RGB."
+    },
+
+    {
+        "id":38,
+        "nombre":"Logitech G915 TKL",
+        "categoria":"Teclados",
+        "precio": 670.00,
+        "stock": 12,
+        "imagen":"https://hca.pe/storage/media/large_LkifBjIS7BIhR5NvNVsyPqQWJzcQY0zOpUZwW2L5.png",
+        "Especificaciones": [
+            "tipo de interruptor mecánico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad inalámbrica",
+            "teclado compacto TKL"
+        ],
+        "descripcion": "teclado logitech g915 tkl con interruptores mecánicos y retroiluminación RGB."
+    },
+
+    {
+        "id":39,
+        "nombre":"Corsair K70 RGB MK.2",
+        "categoria":"Teclados",
+        "precio": 180.00,
+        "stock": 15,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_970509-MPE109739446758_042026-F.webp",
+        "Especificaciones": [
+            "tipo de interruptor mecánico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad USB",
+            "teclado completo"
+        ],
+        "descripcion": "teclado corsair k70 rgb mk.2 con interruptores mecánicos y retroiluminación RGB."
+    },
+
+    {
+        "id":40,
+        "nombre":"HyperX Alloy Origins 60",
+        "categoria":"Teclados",
+        "precio": 150.00,
+        "stock": 20,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_618611-MPE93653910918_102025-F.webp",
+        "Especificaciones": [
+            "tipo de interruptor mecánico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad USB",
+            "teclado compacto 60%"
+        ],
+        "descripcion": "teclado hyperx alloy origins 60 con interruptores mecánicos y retroiluminación RGB."
+    },
+
+    {
+        "id":41,
+        "nombre":"ASUS ROG Scope II 96",
+        "categoria":"Teclados",
+        "precio":550.00,
+        "stock":10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_850068-MLA99988099547_112025-F.webp",
+        "Especificaciones":[
+            "tipo de interruptor mecánico",
+            "retroiluminación RGB",
+            "teclas programables",
+            "conectividad USB",
+            "2.4 GHz SpeedNova Bluetooth USB-C",
+            "96% compacto",
+            "PBT doubleshot",
+            "RGB Aura Sync"
+        ],
+        "descripcion":"Teclado ASUS ROG Strix Scope II 96 Wireless mecánico gaming con diseño compacto 96%, iluminación RGB personalizable y switches ROG NX."
+    },
+    {
+        "id":42,
+        "nombre":"Samsung 990 Pro",
+        "categoria": "Memoria SSD",
+        "precio":370.00,
+        "stock":15,
+        "imagen":"https://computershopperu.com/6015-medium_default/ssd-1tb-samsung-990-pro-nvme-m2-2280-pcie-gen-4x4-pnmz-v9p1t0bam.jpg",
+        "Especificaciones":[
+            "1 TB",
+            "7450 MB/s",
+            "4.0",
+            "Máximo rendimiento"
+        ],
+        "descripcion":"SSD Samsung 990 Pro de 1TB diseñado para gaming de alto rendimiento, con velocidades extremas y gran durabilidad."
+    },
+
+    {
+        "id":43,
+        "nombre":"WD Black SN850X",
+        "categoria":"Memoria SSD",
+        "precio":380.00,
+        "stock":20,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_693106-MLA53003635806_122022-F.webp",
+        "Especificaciones":[
+            "1 TB",
+            "7450 MB/s",
+            "4.0"
+        ],
+        "descripcion":"SSD WD Black SN850X de 1TB optimizado para videojuegos con tiempos de carga rápidos y alto rendimiento."
+    },
+
+    {
+        "id":44,
+        "nombre":"Kingston KC3000 1TB",
+        "categoria": "Memoria SSD",
+        "precio":330.00,
+        "stock":10,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_730102-MLA99989895635_112025-F.webp",
+        "Especificaciones":[
+            "SSD NVMe M.2 2280",
+            "interfaz PCIe 4.0 x4",
+            "velocidad de lectura hasta 7000 MB/s",
+            "velocidad de escritura hasta 7000 MB/s",
+            "memoria 3D TLC NAND",
+            "controlador Phison E18",
+            "cache DRAM integrada"
+        ],
+        "descripcion":"SSD Kingston KC3000 de 1TB con excelente equilibrio entre velocidad, precio y rendimiento para PC gaming."
+    },
+
+    {
+        "id":45,
+        "nombre":"Crucial T500 1TB",
+        "categoria":"Memoria SSD",
+        "precio":400.00,
+        "stock":12,
+        "imagen":"https://m.media-amazon.com/images/I/51+ML9yilBL._AC_SX569_.jpg",
+        "Especificaciones":[
+            "SSD NVMe M.2 2280",
+            "interfaz PCIe 4.0 x4",
+            "velocidad de lectura hasta 7300 MB/s",
+            "velocidad de escritura hasta 7000 MB/s",
+            "memoria Micron TLC NAND",
+            "cache DRAM integrada",
+            "ideal para gaming y creación de contenido"
+        ],
+        "descripcion":"SSD Crucial T500 de 1TB con alto rendimiento para juegos, edición y aplicaciones exigentes."
+    },
+
+    {
+        "id":46,
+        "nombre":"Lexar NM790 1TB",
+        "categoria":"Memoria SSD",
+        "precio":290.00,
+        "stock":25,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_807110-MPE103555008325_012026-F.webp",
+        "Especificaciones":[
+            "SSD NVMe M.2 2280",
+            "interfaz PCIe 4.0 x4",
+            "velocidad de lectura hasta 7400 MB/s",
+            "velocidad de escritura hasta 6500 MB/s",
+            "memoria 3D TLC NAND",
+            "tecnología HMB sin DRAM",
+            "bajo consumo energético"
+        ],
+        "descripcion":"SSD Lexar NM790 de 1TB con excelente relación calidad-precio para equipos gaming modernos."
+    },
+    {
+        "id":47,
+        "nombre":"Samsung 990 EVO Plus 1TB",
+        "categoria":"Memoria SSD",
+        "precio":360.00,
+        "stock":6,
+        "imagen":"https://http2.mlstatic.com/D_NQ_NP_2X_958898-MLA99448316134_112025-F.webp",
+        "Especificaciones":[
+            "SSD NVMe M.2 2280",
+            "compatible con PCIe 4.0 y PCIe 5.0",
+            "velocidad de lectura hasta 7250 MB/s",
+            "velocidad de escritura hasta 6300 MB/s",
+            "memoria Samsung V-NAND TLC",
+            "capacidad 1TB",
+            "alta eficiencia energética"
+        ],
+        "descripcion":"SSD Samsung 990 EVO Plus de 1TB con gran velocidad y compatibilidad para PCs y laptops modernas."
+    }
+
+]

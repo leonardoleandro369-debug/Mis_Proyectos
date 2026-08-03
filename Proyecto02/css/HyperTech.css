@@ -1,0 +1,162 @@
+* {
+    font-family: Georgia, sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: "Times New Roman", sans-serif;
+    background-color: gray;
+}
+
+
+.header {
+    background-color: #1650d8;
+    color: white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    text-align: left;
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+nav a:hover{
+
+    color:#38BDF8;
+
+}
+
+.banner{
+
+    background:#1E3A8A;
+
+    height: 500px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+button {
+    margin-top: 20px;
+    background-color: #38BDF8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #2563EB;
+}
+
+.destacados {
+    padding: 50px 0;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.producto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+}
+
+.contenedor-categorias {
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 30px;
+
+    margin-top: 20px;
+}
+
+.contenedor-categorias div {
+    background-color: #2563EB;
+    color: white;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+}
+
+footer {
+    background-color: #111827;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 50px;
+}
+
+.logo {
+    font-size:32px;
+
+    font-weight:bold;
+
+    color:white;
+}
+
+h1,h2,h3 {
+    
+    font-family: Georgia, sans-serif;
+}
+
+.filtros{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin:40px;
+    flex-wrap:wrap;
+}
+
+.filtros input{
+    width:300px;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.filtros select{
+    padding:12px;
+    border-radius:8px;
+    font-size:16px;
+}

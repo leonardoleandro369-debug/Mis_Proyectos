@@ -1,0 +1,1 @@
+const ofertas = CargarProductos.filter(producto => producto.ofertas === true); 

@@ -1,0 +1,44 @@
+.hero {
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px;
+
+    background:#0F172A;
+
+    color:white;
+
+
+}
+
+.hero-texto {
+    max-width:600px;
+
+}
+
+.hero-texto h2 {
+    font-family: Georgia, sans-serif;
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    font-family: Georgia, sans-serif;
+    font-size: 20px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+
+.hero-imagen {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+
+.hero-imagen img {
+    width: 500px;
+    border-radius: 10px;
+}

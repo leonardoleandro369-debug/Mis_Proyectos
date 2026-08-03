@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+    <html lang = "en">
+        <head>
+            <meta charset = "UTF-8">
+            <meta name = "viewport" content = "width==device-width, initial-scale=1.0">
+            <title>Ofertas | HyperTech</title>
+        <link rel="stylesheet" href="css/HyperTech.css">
+        <link rel= "stylesheet" href="css/Productos.css">
+        </head>
+
+        <body>
+        <header class = "header">
+            <div class = "logo">
+                <h1>HyperTech</h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="Website2.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="Ofertas.html">Promociones</a></li>
+                    <li><a href= "carrito.html">Carrito</a></li>
+                    <li>
+                        <a href = "#">
+                        <span id ="contador-carrito"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+
+        <section class= "titulo-productos">
+            <h2>🔥 Ofertas de Productos:</h2>
+            <p>
+                Aproveche que solo quedan pocos dias
+            </p>
+        </section>
+
+        <section class= "banne-ofertas">
+            <h3>
+                Hasta un 45% en descuentos
+            </h3>
+                <p>Promociones por tiempo limitado</p>
+
+        </section>
+
+        <section class = "filtros" >
+
+            <input
+            type="text"
+            id="buscador"
+            placeholder="🔍 Buscar productos...">
+
+        <select id="categoria">
+
+            <option value="Todos">Todas las categorías</option>
+
+            <option value="CPU">Procesadores</option>
+
+            <option value="GPU">Tarjetas de Video</option>
+
+            <option value="RAM">Memorias RAM</option>
+
+            <option value="SSD">SSD</option>
+
+            <option value="Monitor">Monitores</option>
+
+            <option value="Laptop">Laptops</option>
+
+            <option value="Mouse">Mouse</option>
+
+            <option value="Teclado">Teclados</option>
+
+            <option value="Audifonos">Audífonos</option>
+
+        </select>
+
+        <select id="orden">
+
+            <option value="">Ordenar por</option>
+
+            <option value="menor">Precio: menor a mayor</option>
+
+            <option value="mayor">Precio: mayor a menor</option>
+
+            <option value="nombre">Nombre (A-Z)</option>
+
+        </select>
+
+    </section>
+
+    <main>
+        <div id="lista-productos" class="contenedor-productos"></div>
+    </main>
+
+    <footer>
+        <p>
+            © 2026 HyperTech | Tecnología para gamers, estudiantes y profesionales.
+        </p>
+    </footer>
+
+    <script src="js/Producto.js"></script>
+    <script src="js/Buscador.js"></script>
+    <script src="js/Carrito.js"></script>
+
+
+
+    </html>

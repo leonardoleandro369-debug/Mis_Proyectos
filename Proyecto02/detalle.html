@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Detalle del Producto | HyperTech</title>
+            <link rel="stylesheet" href="css/HyperTech.css">
+            <link rel="stylesheet" href="css/Detalle.css">
+            <link rel="stylesheet" href="css/Productos.css">
+        </head>
+        <body>
+            <header class = "header">
+                <div class = "logo">
+                    <h1>HyperTech</h1>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="Website2.html">Inicio</a></li>
+                        <li><a href="Productos.html">Productos</a></li>
+                        <li><a href="Ofertas.html">Promociones</a></li>
+                        <li><a href= "carrito.html">carrito</a></li>
+                        <li>
+                            <a href = "#">
+                            <span id ="contador-carrito"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <section class = "detalle-producto">
+                    <div class = "imagen-detalle">
+                        <img id="imagen-producto" src="" alt="">
+                    </div>
+
+                    <div class = "informacion-detalle">
+                        <h2 id="nombre-producto"></h2>
+                        <p id="descripcion-producto"></p>
+                            <h3>Especificaciones</h3>
+                            <ul id="especificaciones-producto"></ul>
+
+                        <h3>Precio</h3>
+                            
+                        <p id="precio-producto"></p>
+                        <button id="agregar-carrito">Añadir</button>
+
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <p>© 2024 HyperTech. Todos los derechos reservados.</p>
+            </footer>
+
+            <script src="js/Carrito.js"></script>
+            <script src="js/Detalle.js"></script>
+
+        </body>
+
+    </html>

@@ -1,0 +1,22 @@
+[
+    {
+        "id":1,
+        "nombre": "Procesadores"
+    },
+    {
+        "id":2,
+        "nombre": "Tarjetas Graficas"
+    },
+    {
+        "id":3,
+        "nombre": "Monitores"
+    },
+    {
+        "id":4,
+        "nombre": "teclados"
+    },
+    {
+        "id":5,
+        "nombre": "memorias RAM"
+    }
+]

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Productos | HyperTech</title>
+        <link rel="stylesheet" href="css/HyperTech.css">
+        <link rel="stylesheet" href="css/Productos.css">
+    </head>
+
+    <body>
+        <header class = "header">
+            <div class = "logo">
+                <h1>HyperTech</h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="Website2.html">Inicio</a></li>
+                    <li><a href="Productos.html">Productos</a></li>
+                    <li><a href="Ofertas.html">Promociones</a></li>
+                    <li><a href= "carrito.html">carrito</a></li>
+                    <li>
+                        <a href = "#">
+                        <span id ="contador-carrito"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+    </input>
+
+        <section class = "titulo-productos">
+            <h2>Catalogo de Productos</h2>
+            <p>
+                Componentes, periféricos y accesorios de las mejores marcas del mercado.
+            </p>
+
+        </section>
+
+
+
+        <section class="filtros">
+
+        <input
+            type="text"
+            id="buscador"
+            placeholder="🔍 Buscar productos...">
+
+        <select id="categoria">
+
+            <option value="Todos">Todas las categorías</option>
+
+            <option value="Procesadores">Procesadores</option>
+
+            <option value="Tarjeta Grafica">Tarjetas de Video</option>
+
+            <option value="RAM">Memorias RAM</option>
+
+            <option value="SSD">SSD</option>
+
+            <option value="Monitor">Monitores</option>
+
+            <option value="Laptop">Laptops</option>
+
+            <option value="Mouse">Mouse</option>
+
+            <option value="Teclado">Teclados</option>
+
+            <option value="Audifonos">Audífonos</option>
+
+        </select>
+
+        <select id="orden">
+
+            <option value="">Ordenar por</option>
+
+            <option value="menor">Precio: menor a mayor</option>
+
+            <option value="mayor">Precio: mayor a menor</option>
+
+            <option value="nombre">Nombre (A-Z)</option>
+
+        </select>
+
+    </section>
+
+
+    <main>
+
+        <div id="contenedor-productos" class="contenedor-productos">
+
+
+        </div>
+
+    </main>
+    
+
+    <section class= "productos">
+        <div id= "lista-categorias">
+        </div>
+        
+
+    </section>
+
+    <section class = "categorias ">
+        <h2>Seleccionar</h2>
+        <div class="categorias-grid">
+        <div class="categoria" data-categoria = "Procesadores">
+            <img src ="https://cdn-icons-png.flaticon.com/256/984/984442.png" alt="Procesadores">
+            <p>Procesadores</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Tarjeta Grafica">
+            <img src ="https://cdn-icons-png.flaticon.com/256/11152/11152748.png" alt="Tarjeta Grafica">
+            <p>Tarjeta de Video</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Memoria RAM">
+            <img src ="https://cdn-icons-png.flaticon.com/256/3786/3786576.png" alt="Memoria RAM">
+            <p>Memoria RAM</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Memoria SSD">
+            <img src ="https://cdn-icons-png.flaticon.com/256/2286/2286775.png" alt="Memoria SSD">
+            <p>Memoria SSD</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Monitor">
+            <img src ="https://cdn-icons-png.flaticon.com/256/3474/3474362.png" alt="Monitor">
+            <p>Monitor</p>
+        </div>
+        <div class="categoria" data-categoria = "Laptops">
+            <img src ="https://cdn-icons-png.flaticon.com/256/189/189561.png" alt="Laptops">
+            <p>Laptops</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Mouse">
+            <img src ="https://cdn-icons-png.flaticon.com/256/3355/3355054.png" alt="Mouse">
+            <p>Mouse</p>
+        </div>
+
+        <div class="categoria" data-categoria = "Teclados">
+            <img src ="https://cdn-icons-png.flaticon.com/256/3273/3273997.png" alt="Teclados">
+            <p>Teclados</p>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 HyperTech | Tecnología para gamers, estudiantes y profesionales.
+        </p>
+
+    </footer>
+
+
+     <script src="js/Producto.js"></script>
+    <script src="js/Carrito.js"></script>
+    <script src="js/Buscador.js"></script>
+
+
+
+    </body>
